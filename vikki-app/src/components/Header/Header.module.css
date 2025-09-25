@@ -1,0 +1,11 @@
+.header { position: sticky; top: 0; z-index: 10; height: var(--header-h); backdrop-filter: saturate(140%) blur(8px); background: rgba(255, 255, 255, 0.85); border-bottom: 1px solid var(--border-color); }
+.headerInner { max-width: 1100px; margin: 0 auto; height: 100%; display: flex; align-items: center; gap: 12px; padding: 0 16px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 800; }
+.logoImg { height: 40px; width: auto; display: block; }
+.tabs { margin-left: 8px; display: flex; gap: 10px; }
+.tab { padding: 8px 12px; border-radius: 999px; font-weight: 600; color: #000; background: transparent; border: 1px solid transparent; cursor: pointer; transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease; }
+.tab:hover { color: #000; background: #f3f4f6; border-color: #e5e7eb; }
+.tab.active { color: #000; background: #e5e7eb; border-color: #e5e7eb; }
+.headerActions { margin-left: auto; display: flex; gap: 10px; }
+.iconBtn { width: 40px; height: 40px; border-radius: var(--radius-s); border: 1px solid var(--border-color); display: grid; place-items: center; background: #fff; cursor: pointer; font-size: 16px; color: #000; transition: all 0.2s ease; }
+.iconBtn:hover { color: #000; border-color: #e5e7eb; transform: translateY(-2px); box-shadow: var(--shadow-sm); }
